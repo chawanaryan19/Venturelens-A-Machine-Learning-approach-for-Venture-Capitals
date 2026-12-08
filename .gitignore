@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Everything the script generates (it can be recreated by running the code)
+outputs/*
+!outputs/.gitkeep
+
+# Dataset (see data/README.md)
+data/*.csv
+!data/.gitkeep
+
+# Editor / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
