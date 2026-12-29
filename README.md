@@ -6,7 +6,7 @@ brings the answers together in an interactive tool called **VentureLens**.
 
 > MSc Applied Statistics and Analytics, DDA 3 course project (Group 6). Mentor: Prof. Nikhil Pawanikar.
 
-**Live links:** [VentureLens tool](https://jazzy-zabaione-e1fd2c.netlify.app/) · [EDA dashboard](https://lambent-dolphin-226fe8.netlify.app/) · [Full project report](reports/Project_Report.docx)
+**Live links:** [VentureLens tool](https://jazzy-zabaione-e1fd2c.netlify.app/) · [EDA dashboard](https://lambent-dolphin-226fe8.netlify.app/) · [Full project report](https://github.com/chawanaryan19/Venturelens-A-Machine-Learning-approach-for-Venture-Capitals/blob/main/VentureLens_Report.pdf)
 
 ---
 
